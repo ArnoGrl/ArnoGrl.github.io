@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ZTH" />
+    <link rel="icon" href="/zth/favicon.ico" />
+    <link rel="apple-touch-icon" href="/zth/apple-touch-icon.png" />
+    <title>ZTH</title>
+    <!--
+      expo-sqlite needs SharedArrayBuffer, so a cross-origin isolated page. GitHub Pages cannot send
+      the COOP/COEP headers: this service worker adds them (one reload on the first visit).
+    -->
+    <script src="/zth/coi-serviceworker.js"></script>
+    <style id="fonts">
+      /* The app's embedded fonts (src/theme/typography.ts), copied by scripts/web-build.sh. */
+      @font-face {
+        font-family: 'Anton-Regular';
+        src: url('/zth/fonts/Anton-Regular.ttf') format('truetype');
+        font-display: block;
+      }
+      @font-face {
+        font-family: 'BebasNeue-Regular';
+        src: url('/zth/fonts/BebasNeue-Regular.ttf') format('truetype');
+        font-display: block;
+      }
+      @font-face {
+        font-family: 'Barlow-Regular';
+        src: url('/zth/fonts/Barlow-Regular.ttf') format('truetype');
+        font-display: block;
+      }
+      @font-face {
+        font-family: 'Barlow-Medium';
+        src: url('/zth/fonts/Barlow-Medium.ttf') format('truetype');
+        font-display: block;
+      }
+      @font-face {
+        font-family: 'Barlow-SemiBold';
+        src: url('/zth/fonts/Barlow-SemiBold.ttf') format('truetype');
+        font-display: block;
+      }
+      @font-face {
+        font-family: 'Barlow-Bold';
+        src: url('/zth/fonts/Barlow-Bold.ttf') format('truetype');
+        font-display: block;
+      }
+    </style>
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background-color: #0e0f12;
+      }
+      body {
+        overflow: hidden;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/zth/favicon.ico"/></head>
+  <body>
+    <noscript>Active JavaScript pour utiliser ZTH.</noscript>
+    <div id="root"></div>
+  <script src="/zth/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/zth/_expo/static/js/web/__common-6b8deeacf6b7991fe044eb74cab92864.js" defer></script><script src="/zth/_expo/static/js/web/index-4e29498055a26719e9953b874fe3291e.js" defer></script>
+</body>
+</html>
